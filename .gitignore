@@ -1,0 +1,11 @@
+# JMeter result files
+/results/
+
+# Generated JMeter HTML dashboards
+/reports/
+
+# JMeter's default log file
+/jmeter.log
+
+# Java crash logs
+hs_err_pid*
